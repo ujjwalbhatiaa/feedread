@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feedread"
+version = "1.0.0"
+description = "Subscribe to RSS/Atom feeds and read the latest entries from the command line — stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+
+[project.scripts]
+feedread = "feedread.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["feedread*"]
